@@ -1,0 +1,14 @@
+name: pusher_beams_android
+description: Pusher Beams Android local package
+version: 1.1.2
+homepage: https://pusher.com/beams
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.pusher.pusher_beams
+        pluginClass: YourPluginClassName # استبدل هذا باسم الكلاس الرئيسي في كودك إن وجد
